@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>بحث الترانزستور</title>
+<meta name="claude:search" content="موقع بحث عربي متحرك عن الترانزستور بمجسمات ثلاثية الأبعاد. فيه مقدمة وملف البحث وعرض تقديمي ومصادر. Animated Arabic transistor research site with 3D models.">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#e3261f;--teal:#067a78;--yellow:#ffc62b;--paper:#fffaf2;--ink:#221a17;box-sizing:border-box;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--red:#b91e19;--teal:#055c5b;--paper:#211a18;--ink:#f7ede0}}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{font:400 17px/1.9 Cairo,Tahoma,sans-serif;background:var(--red);color:#fff;transition:background .7s;overflow-x:hidden}
+h1,h2,h3,nav a,button,.big{font-family:Lalezar,Cairo,sans-serif;font-weight:400;line-height:1.3}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;justify-content:center;gap:6px;padding:10px 6px;background:var(--paper)}
+nav a{color:var(--ink);text-decoration:none;padding:4px 12px;border-radius:30px;font-size:clamp(14px,3.8vw,19px);white-space:nowrap}
+nav a.on{background:var(--yellow);color:#221a17}
+canvas{position:fixed;inset:0;z-index:1;pointer-events:none}
+section{min-height:92vh;padding:32px 20px;max-width:900px;margin:auto;text-align:center}
+section>*:not(.stage):not(.ring){position:relative;z-index:2}
+p,li{max-width:62ch;margin-inline:auto}
+h1{font-size:clamp(64px,19vw,170px)}
+h2{font-size:clamp(40px,10vw,72px);margin-bottom:8px}
+.stage{height:42vh}
+.stats{display:flex;justify-content:center;gap:32px}
+.big{font-size:46px;color:var(--yellow);display:block}
+.ring{position:relative;width:min(94vw,500px);aspect-ratio:1;margin:12px auto}
+.ring .stage{position:absolute;inset:25%;height:auto}
+.ring button{position:absolute;z-index:2;width:23%;aspect-ratio:1;border-radius:50%;translate:-50% -50%;font-size:clamp(14px,4vw,19px)}
+button{cursor:pointer;border:0;background:var(--paper);color:var(--ink);border-radius:30px;padding:6px 18px;font-size:19px;transition:transform .25s,background .25s}
+button:hover{transform:scale(1.08)}
+button.on{background:var(--yellow);color:#221a17}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+#info{min-height:4em;font-weight:700}
+details,.slide{background:var(--paper);color:var(--ink);border-radius:18px;text-align:start}
+details{margin:10px 0;padding:10px 18px}
+summary{font:24px Lalezar,Cairo,sans-serif;cursor:pointer}
+ul{padding-inline-start:22px}
+.slide{min-height:340px;padding:28px;display:none;margin:12px 0}
+.slide.on{display:block;animation:in .5s}
+.slide h3{font-size:34px;color:var(--teal);margin-bottom:12px}
+@media(prefers-color-scheme:dark){.slide h3{color:var(--yellow)}}
+@keyframes in{from{opacity:0;transform:translateX(-60px) rotate(-3deg)}}
+@keyframes drop{from{opacity:0;transform:translateY(-70px) scale(1.3)}}
+h1{animation:drop .9s cubic-bezier(.2,1.6,.4,1)}
+.sources a{display:block;background:var(--paper);color:var(--ink);border-radius:16px;padding:14px;margin:10px 0;text-decoration:none;font-weight:700}
+footer{position:relative;z-index:2;background:var(--paper);color:var(--ink);text-align:center;padding:30px 16px}
+footer .big{color:var(--red);font-size:clamp(64px,20vw,190px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><a href="#intro">المقدمة</a><a href="#paper">ملف البحث</a><a href="#show">العرض التقديمي</a><a href="#refs">المصادر</a></nav>
+
+<section id="home" data-bg="--red">
+<h1>الترانزستور!</h1>
+<p>قطعة صغيرة غيّرت العالم</p>
+<div class="stage"></div>
+<div class="stats"><div><span class="big" data-n="1947">0</span>سنة الاختراع</div><div><span class="big" data-n="3">0</span>أطراف</div><div><span class="big" data-n="1956">0</span>جائزة نوبل</div></div>
+</section>
+
+<section id="intro" data-bg="--teal">
+<h2>المقدمة</h2>
+<p>الترانزستور عنصر إلكتروني مصنوع من مواد شبه موصلة مثل السيليكون والجرمانيوم، ويعمل مفتاحًا أو مكبّرًا للإشارة الكهربية. ظهر في معامل بل سنة 1947، وأصبح أساس كل الأجهزة الحديثة.</p>
+<div class="ring"><div class="stage"></div></div>
+<p id="info" aria-live="polite">اضغط على أي دائرة حوالين المجسم.</p>
+</section>
+
+<section id="paper" data-bg="--red">
+<h2>ملف البحث</h2>
+<details open><summary>تاريخ الاختراع</summary><p>في ديسمبر 1947 نجح جون باردين ووالتر براتين في معامل بل في تشغيل أول ترانزستور (نقطي التلامس) من الجرمانيوم. ثم ابتكر ويليام شوكلي الترانزستور الوصلي سنة 1948، وحصل الثلاثة على جائزة نوبل في الفيزياء سنة 1956.</p></details>
+<details><summary>التركيب</summary><p>الترانزستور ثنائي القطبية (BJT) يتكون من ثلاث طبقات شبه موصلة:</p><ul><li>الباعث (E): يرسل حاملات الشحنة.</li><li>القاعدة (B): طبقة رقيقة جدًا تتحكم في التيار.</li><li>المجمّع (C): يستقبل حاملات الشحنة.</li></ul></details>
+<details><summary>طريقة العمل</summary><p>تيار صغير في القاعدة يتحكم في تيار أكبر بين المجمّع والباعث. في منطقة التكبير: IC = β × IB ، وكذلك IE = IB + IC.</p><ul><li>منطقة القطع: مفتاح مفتوح.</li><li>منطقة التكبير: مكبّر للإشارة.</li><li>منطقة التشبع: مفتاح مغلق.</li></ul></details>
+<details><summary>الأنواع</summary><ul><li>ثنائي القطبية BJT: نوعه NPN أو PNP، ويتحكم فيه التيار.</li><li>تأثير المجال FET، وأشهره MOSFET: يتحكم فيه الجهد.</li></ul></details>
+<details><summary>التطبيقات والأهمية</summary><p>يوجد في الحواسيب والهواتف والراديو ومكبرات الصوت ومصادر القدرة. حلّ محل الصمامات المفرغة لأنه أصغر وأقل استهلاكًا للطاقة وأقل حرارة، والمعالج الحديث يحتوي على مليارات منه.</p></details>
+<details><summary>الخاتمة</summary><p>الترانزستور من أهم اختراعات القرن العشرين، فبدونه ما كانت ثورة الإلكترونيات والاتصالات التي نعيشها.</p></details>
+</section>
+
+<section id="show" data-bg="--teal">
+<h2>العرض التقديمي</h2>
+<div class="slide on"><h3>ما هو الترانزستور؟</h3><ul><li>عنصر من أشباه الموصلات</li><li>له ثلاثة أطراف</li><li>يعمل مفتاحًا أو مكبّرًا</li></ul></div>
+<div class="slide"><h3>من اخترعه؟</h3><ul><li>باردين وبراتين وشوكلي</li><li>معامل بل، 1947</li><li>نوبل في الفيزياء 1956</li></ul></div>
+<div class="slide"><h3>مكوناته</h3><ul><li>الباعث E</li><li>القاعدة B</li><li>المجمّع C</li></ul></div>
+<div class="slide"><h3>كيف يعمل؟</h3><p>زي محبس المياه: حركة صغيرة في المحبس (القاعدة) تتحكم في تدفق كبير (من المجمّع للباعث).</p></div>
+<div class="slide"><h3>أين نستخدمه؟</h3><ul><li>الموبايل والكمبيوتر</li><li>السماعات والمكبرات</li><li>الشواحن ودوائر التحكم</li></ul></div>
+<button id="prev">السابق</button> <span id="num">1 / 5</span> <button id="next">التالي</button>
+</section>
+
+<section id="refs" data-bg="--red" class="sources">
+<h2>المصادر</h2>
+<a target="_blank" rel="noopener" href="https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/">متحف تاريخ الكمبيوتر: اختراع أول ترانزستور</a>
+<a target="_blank" rel="noopener" href="https://computerhistory.org/blog/who-invented-the-transistor/">متحف تاريخ الكمبيوتر: من اخترع الترانزستور؟</a>
+<a target="_blank" rel="noopener" href="https://spectrum.ieee.org/honoring-the-trailblazing-transistor">مجلة IEEE Spectrum: تكريم الترانزستور</a>
+<a target="_blank" rel="noopener" href="https://www.aps.org/funding-recognition/historic-sites/bell-telephone-laboratories">الجمعية الفيزيائية الأمريكية: معامل بل</a>
+</section>
+
+<footer><div class="big">ترانزستور</div><p>إعداد الطالب: عمر هاني</p><p>حقوق النشر محفوظة © 2026</p></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>[...document.querySelectorAll(s)];
+let pick=()=>{};
+const items=[["الباعث","E",0,"الباعث (E): يرسل حاملات الشحنة داخل الترانزستور."],["القاعدة","B",0,"القاعدة (B): طبقة رقيقة تتحكم في مرور التيار."],["المجمّع","C",0,"المجمّع (C): يستقبل حاملات الشحنة."],["صغير","",0,"غلاف TO-92: شكل شائع للإشارات الصغيرة مثل BC547."],["قدرة","",1,"غلاف TO-220: للقدرة العالية، وله لوح معدني لتصريف الحرارة."],["NPN","",2,"تركيب NPN: طبقة P رقيقة بين طبقتين N، والإلكترونات تتحرك من الباعث للمجمّع."]];
+const ring=document.querySelector('.ring');
+items.forEach((it,i)=>{const b=document.createElement('button'),a=i*Math.PI/3;b.textContent=it[0];b.style.left=50+38*Math.sin(a)+'%';b.style.top=50-38*Math.cos(a)+'%';b.onclick=()=>{$('.ring button').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('info').textContent=it[3];pick(it[1],it[2])};ring.append(b)});
+
+let s=0;const go=d=>{const q=$('.slide');s=(s+d+q.length)%q.length;q.forEach((e,i)=>e.classList.toggle('on',i===s));num.textContent=(s+1)+' / '+q.length};
+prev.onclick=()=>go(-1);next.onclick=()=>go(1);
+
+$('[data-n]').forEach(e=>{let t0;const f=t=>{t0??=t;const k=Math.min((t-t0)/1800,1);e.textContent=Math.round(e.dataset.n*(1-(1-k)**3));k<1&&requestAnimationFrame(f)};requestAnimationFrame(f)});
+
+function onScroll(){let cur;$('section').forEach(e=>{if(e.getBoundingClientRect().top<innerHeight*.5)cur=e});if(!cur)return;document.body.style.background=`var(${cur.dataset.bg})`;$('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+cur.id))}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+if(window.THREE)try{
+const T=THREE,R=new T.WebGLRenderer({antialias:true,alpha:true}),scene=new T.Scene(),cam=new T.PerspectiveCamera(35,1,.1,100);
+cam.position.z=12;document.body.prepend(R.domElement);
+const size=()=>{R.setPixelRatio(Math.min(devicePixelRatio,2));R.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()};size();addEventListener('resize',size);
+scene.add(new T.HemisphereLight(0xffffff,0x444444,.9));const sun=new T.DirectionalLight(0xffffff,.9);sun.position.set(3,4,6);scene.add(sun);
+const mat=(c,m=.2,r=.45)=>new T.MeshStandardMaterial({color:c,metalness:m,roughness:r});
+const add=(g,geo,m,x=0,y=0,z=0)=>{const o=new T.Mesh(geo,m);o.position.set(x,y,z);g.add(o);return o};
+const text=(t,bg,w,h)=>{const c=document.createElement('canvas');c.width=256;c.height=256*h/w;const x=c.getContext('2d');x.fillStyle=bg;x.fillRect(0,0,c.width,c.height);x.fillStyle='#fff';x.font='bold 64px sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText(t,128,c.height/2);return new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshStandardMaterial({map:new T.CanvasTexture(c),roughness:.5}))};
+const legs=(g,names,y)=>g.legs=names.split('').map((n,i)=>{const o=add(g,new T.CylinderGeometry(.09,.09,2,16),mat(0xd9d9d9,.8,.3),(i-1)*.6,y,-.2);o.name=n;return o});
+const a=new T.Group(),b=new T.Group(),c=new T.Group(),black=mat(0x1c1c1f);
+add(a,new T.CylinderGeometry(1.1,1.1,1.8,48,1,false,Math.PI/2,Math.PI),black,0,.7);
+const face=text('BC547','#242428',2.2,1.8);face.position.y=.7;a.add(face);legs(a,'CBE',-1.2);
+add(b,new T.BoxGeometry(2,1.6,.6),black,0,.2,-.1);add(b,new T.BoxGeometry(2,2.8,.2),mat(0xbfc3c7,.8,.3),0,.8,-.5);add(b,new T.TorusGeometry(.3,.08,16,32),black,0,1.7,-.38);
+const l=text('TIP31C','#242428',1.9,1.4);l.position.set(0,.2,.21);b.add(l);legs(b,'BCE',-1.5);
+[['N','#e8791c',-1.05,1.2],['P','#0a9c94',0,.8],['N','#e8791c',1.05,1.2]].forEach(([n,col,x,w])=>{add(c,new T.BoxGeometry(w,1.6,1),mat(col),x,.6);const p=text(n,col,w,1.6);p.position.set(x,.6,.51);c.add(p)});
+legs(c,'CBE',-1.1);c.legs[0].position.x=-1.05;c.legs[2].position.x=1.05;
+const dots=Array.from({length:14},(_,i)=>add(c,new T.SphereGeometry(.08,12,12),mat(0xffc62b),0,i%5*.3,.62));
+const models=[a,b,c],root=new T.Group();models.forEach(m=>{root.add(m);m.visible=m===a});scene.add(root);
+let spin=0;
+pick=(pin,i)=>{models.forEach((m,j)=>{m.visible=j===i;m.legs.forEach(o=>{const on=o.name===pin;o.material.color.set(on?0xffc62b:0xd9d9d9);o.scale.set(on?1.8:1,1,on?1.8:1)})});spin=Math.PI*2};
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let k=0;
+(function loop(t=0){requestAnimationFrame(loop);
+let best,dist=1e9;$('.stage').forEach(e=>{const r=e.getBoundingClientRect(),d=Math.abs(r.top+r.height/2-innerHeight/2);if(d<dist){dist=d;best=r}});
+const u=2*12*Math.tan(17.5*Math.PI/180)/innerHeight,see=dist<innerHeight*.8;
+const x=(best.left+best.width/2-innerWidth/2)*u,y=(innerHeight/2-best.top-best.height/2)*u;
+k+=((see?Math.min(best.height,best.width)*u/4.2:0)-k)*.1;
+root.position.x+=(x-root.position.x)*.2;root.position.y+=(y-root.position.y)*.2;root.scale.setScalar(k);
+spin*=.93;root.rotation.y=(calm?-.4:Math.sin(t/1100)*.55)+spin+(calm?0:scrollY/900*Math.sin(Math.min(dist/innerHeight,1)*Math.PI)*4);root.rotation.x=.15;
+dots.forEach((d,i)=>d.position.x=1.5-((t/1200+i/14)%1)*3);
+R.render(scene,cam)})();
+}catch(e){}
+</script>
+</body>
+</html>
